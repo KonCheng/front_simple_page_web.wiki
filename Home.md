@@ -15,3 +15,4 @@ Welcome to the front_simple_page_web wiki!
 
 ## 搭建教程
 ### 一、安装node.js运行环境
+`npm install`
