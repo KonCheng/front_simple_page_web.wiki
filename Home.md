@@ -86,3 +86,9 @@ Welcome to the front_simple_page_web wiki!
 * **启动项目**
 
   `npm run dev`
+
+* **测试**
+
+  出现编译成功提示后，在浏览器输入http://localhost:8080，显示出Welcome to Your Vue.js App界面，即安装成功。
+
+
