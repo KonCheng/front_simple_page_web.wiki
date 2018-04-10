@@ -14,3 +14,4 @@ Welcome to the front_simple_page_web wiki!
 6、**nginx** 前端服务器
 
 ## 搭建教程
+### 一、安装node.js运行环境
