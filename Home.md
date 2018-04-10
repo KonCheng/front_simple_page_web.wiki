@@ -92,3 +92,13 @@ Welcome to the front_simple_page_web wiki!
   出现编译成功提示后，在浏览器输入http://localhost:8080，显示出 Welcome to Your Vue.js App 界面，即安装成功。
 
 
+## 填坑！！
+执行`npm run dev`命令后，提示Error: Cannot find module 'opn'等
+
+原因：依赖项没有被安装
+
+解决方法： 
+
+`cnpm install opn --save-dev`
+
+安装后重新执行`npm run dev`
