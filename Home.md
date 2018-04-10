@@ -21,6 +21,7 @@ Welcome to the front_simple_page_web wiki!
 * 打开命令提示符窗口（按`win+r`，输入`cmd`，点击回车）
 * 输入命令
 `node -v`
-回车，如果安装正常则打印出当前node.js的版本号
+回车，如果安装正常则打印出当前node.js的版本号（v-8.9.3）；
+
 `npm -v`
-回车，如果安装正常则打印出当前npm的版本号
+回车，如果安装正常则打印出当前npm的版本号（5.5.1）
