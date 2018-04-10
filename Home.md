@@ -83,6 +83,6 @@ Welcome to the front_simple_page_web wiki!
 
   注：--save参数的意义是把vue-router和vue-resource的配置写进项目配置文件
 
-* 启动项目
+* **启动项目**
 
   `npm run dev`
