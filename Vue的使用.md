@@ -31,18 +31,27 @@
 3、 创建一个Vue实例
 
   `<script>
+
     var app = new Vue({
+
       el: '#app',
+
       data: {
+
         message: 'Hello Vue!'
+
       }
+
     })
-  </script>`
+
+ \</script>`
 
 4、 使用Vue模版语法
 
 `\<div id="app">
+
     {{ message }}
+
   \</div>`
 
 实际编写时，请删掉\<div>标签前的 \ 
@@ -54,7 +63,7 @@
 ### 数据绑定
 在id为'app'的/<div>里添加一个input输入框
 
-`/<input v-model="message" />`
+`\<input v-model="message" />`
 
 在输入框输入数值，会发现上面显示的数值随之改变，这就是vue的数据绑定.
 
@@ -66,3 +75,43 @@
 组件 (Component) 是 Vue.js 最强大的功能之一。组件可以扩展 HTML 元素，封装可重用的代码。在较高层面上，组件是具有特殊功能的自定义元素。可以像垒积木一样通过组合组件组成一个页面。
 ### 创建一个组件
 在components目录下，仿照app.vue创建一个FirstComponent.vue文件
+
+`\<template>
+
+  \<div id="firstcomponent">
+
+    <img src="../assets/logo.png">
+
+    <h1>This is a title.</h1>
+
+    <a href="mailto:cydyx00@vip.qq.com"> written by {{ author }} </a>
+
+  \</div>
+
+\</template>
+
+\<script>
+
+  export default {
+
+    name: "firstComponent",
+
+    data() {
+
+     return {
+
+        author: 'KonCheng<cydyx00@vip.qq.com>'
+
+      }
+
+    }
+
+}
+
+\</script>
+
+\<style scoped>
+
+\</style>
+
+`
