@@ -30,10 +30,12 @@ Welcome to the front_simple_page_web wiki!
 1. 安装淘宝镜像。通过安装淘宝镜像，在使用npm安装包时，有可能因为资源在国外造成包下载过慢。可以使用淘宝提供的国内镜像，加快安装速度。
 
 `npm install -g cnpm --registry= https://registry.npm.taobao.org`
+
 2. 安装webpack
 `cnpm install webpack -g`
 
 注：使用cnpm命令是使用淘宝镜像下载安装包
+
 3. 安装vue脚手架（vue-cli）。通过vue脚手架，可以快速创建vue项目
 
 `npm install vue-cli -g`
