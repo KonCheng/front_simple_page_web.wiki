@@ -2,3 +2,51 @@
 推荐使用[WebStorm](https://download.jetbrains.8686c.com/webstorm/WebStorm-2018.1.exe)软件进行开发
 
 ## 项目结构
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/2.png)
+
+* build：build配置文件
+* config：配置文件
+* node_modules：node.js插件
+* src：源文件目录，开发程序所在的目录
+  * assets：资源文件、图片、js、css文件目录等
+  * components：Vue组件目录
+  * router：vue路由目录
+  * app.vue：项目主页面，是其他页面和组件的容器
+  * **main.js：项目入口文件**
+* static：静态文件存放的目录，比如图片,js,css文件
+* wiki：编辑github wiki的图片目录，请忽略
+
+## Vue.js基础
+请在[vue.js官网](https://cn.vuejs.org/v2/guide/index.html)学习Vue基础，这里简要介绍vue声明式渲染与数据绑定
+### 声明式渲染
+1、 创建一个.html文件，需包含一个id为'app'的\<div>[（或点击下载）](https://gist.githubusercontent.com/chrisvfritz/7f8d7d63000b48493c336e48b3db3e52/raw/ed60c4e5d5c6fec48b0921edaed0cb60be30e87c/index.html)
+
+`\<div id="app">
+ \</div>`
+
+2、 引入vue.js
+
+  `<script src=\"https://unpkg.com/vue\"></script>`
+
+3、 创建一个Vue实例
+
+  `<script>
+    var app = new Vue({
+      el: '#app',
+      data: {
+        message: 'Hello Vue!'
+      }
+    })
+  </script>`
+
+4、 使用Vue模版语法
+
+`\<div id="app">
+    {{ message }}
+  \</div>`
+
+实际编写时，请删掉\<div>标签前的 \ 
+
+用浏览器打开.html文件，会发现使用模版语法的地方，已经被替换成了Vue实例中用data声明的值。
+
+
