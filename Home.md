@@ -15,4 +15,12 @@ Welcome to the front_simple_page_web wiki!
 
 ## 搭建教程
 ### 一、安装node.js运行环境
-`npm install`
+1. 下载[node.js安装包](http://nodejs.cn/download/)，选择对应操作系统安装包（Windows 64为msi格式）
+2. 双击下载的文件运行安装，一路next无悬念
+3. 检验安装
+* 打开命令提示符窗口（按`win+r`，输入`cmd`，点击回车）
+* 输入命令
+`node -v`
+回车，如果安装正常则打印出当前node.js的版本号
+`npm -v`
+回车，如果安装正常则打印出当前npm的版本号
