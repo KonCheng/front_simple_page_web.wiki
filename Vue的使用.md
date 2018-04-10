@@ -49,4 +49,17 @@
 
 用浏览器打开.html文件，会发现使用模版语法的地方，已经被替换成了Vue实例中用data声明的值。
 
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/3.png)
 
+### 数据绑定
+在id为'app'的/<div>里添加一个input输入框
+
+`/<input v-model="message" />`
+
+在输入框输入数值，会发现上面显示的数值随之改变，这就是vue的数据绑定.
+
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/4.png)
+
+除此之外，Vue还可以与从服务器获取来的值进行数据绑定.
+
+## Vue组件
