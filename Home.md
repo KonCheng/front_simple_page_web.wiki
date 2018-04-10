@@ -3,7 +3,7 @@ Welcome to the front_simple_page_web wiki!
 ## 应用技术
 1、**[node.js](http://nodejs.cn/)** 轻量、高效的JavaScript 运行环境
 
-2、**webpack** 打包工具
+2、**webpack** 打包工具，Vue生成的是一系列列.vue文件，需要webpack解析成js、css文件，才能在浏览器正常访问
 
 3、**vue全家桶**（[vue.js](https://cn.vuejs.org/index.html), vue-cli, [vue-router](https://router.vuejs.org/zh-cn/), vue-resource, vue-loader）一款轻量级、高性能、渐进式JavaScript 框架
 
