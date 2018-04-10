@@ -21,40 +21,41 @@
 ### 声明式渲染
 1、 创建一个.html文件，需包含一个id为'app'的\<div>[（或点击下载）](https://gist.githubusercontent.com/chrisvfritz/7f8d7d63000b48493c336e48b3db3e52/raw/ed60c4e5d5c6fec48b0921edaed0cb60be30e87c/index.html)
 
-`\<div id="app">
- \</div>`
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My first Vue app</title>
+</head>
+<body>
+  <div id="app">
+  </div>
+</body>
+</html>
+```
 
 2、 引入vue.js
-
-  `<script src=\"https://unpkg.com/vue\"></script>`
+```
+<script src="https://unpkg.com/vue"></script>
+```
 
 3、 创建一个Vue实例
-
-  `<script>
-
+```
+<script>
     var app = new Vue({
-
       el: '#app',
-
       data: {
-
         message: 'Hello Vue!'
-
       }
-
     })
-
- \</script>`
-
+</script>
+```
 4、 使用Vue模版语法
-
-`\<div id="app">
-
+```
+<div id="app">
     {{ message }}
-
-  \</div>`
-
-实际编写时，请删掉\<div>标签前的 \ 
+</div>
+```
 
 用浏览器打开.html文件，会发现使用模版语法的地方，已经被替换成了Vue实例中用data声明的值。
 
@@ -62,8 +63,9 @@
 
 ### 数据绑定
 在id为'app'的/<div>里添加一个input输入框
-
-`\<input v-model="message" />`
+```
+<input v-model="message" />
+```
 
 在输入框输入数值，会发现上面显示的数值随之改变，这就是vue的数据绑定.
 
@@ -74,44 +76,32 @@
 ## Vue组件
 组件 (Component) 是 Vue.js 最强大的功能之一。组件可以扩展 HTML 元素，封装可重用的代码。在较高层面上，组件是具有特殊功能的自定义元素。可以像垒积木一样通过组合组件组成一个页面。
 ### 创建一个组件
-在components目录下，仿照app.vue创建一个FirstComponent.vue文件
-
-`\<template>
-
-  \<div id="firstcomponent">
-
-    <img src="../assets/logo.png">
-
+1. 在components目录下，仿照app.vue创建一个FirstComponent.vue文件，在这个文件中，没有使用其他组件构建页面
+```
+<template>
+  <div id="firstcomponent">
     <h1>This is a title.</h1>
-
     <a href="mailto:cydyx00@vip.qq.com"> written by {{ author }} </a>
-
-  \</div>
-
-\</template>
-
-\<script>
-
+  </div>
+</template>
+<script>
   export default {
-
     name: "firstComponent",
-
     data() {
-
      return {
-
         author: 'KonCheng<cydyx00@vip.qq.com>'
-
       }
-
     }
-
 }
+</script>
 
-\</script>
+<style scoped>
+</style>
+```
+2. 在路由中添加一条记录
+  1. 打开router目录下的index.js文件
+  2. 导入组件文件
+```
 
-\<style scoped>
-
-\</style>
-
-`
+```
+  3. 添加路由
