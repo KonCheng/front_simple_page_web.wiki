@@ -108,14 +108,14 @@ import FirstComponent from '@/components/FirstComponent'
   2. 注册组件
     在data()数据后面添加
 ```
-comments :{
-    'firstComponent' : FirstComponent
+components :{
+     FirstComponent
 }
 ```
   3. 使用组件
     在\<template>\</template>标签的\<div>\</div>里最后面添加
 ```
-<firstComponent></firstComponent>
+<FirstComponent></FirstComponent>
 ```
 此时的HelloWorld.vue部分代码如下
 ```
@@ -134,7 +134,7 @@ comments :{
         </a>
       </li>
     </ul>
-    <firstComponent></firstComponent>
+    <FirstComponent></FirstComponent>
   </div>
 </template>
 
@@ -147,8 +147,8 @@ export default {
       msg: 'Welcome to Your Vue.js App'
     }
   },
-  comments :{
-    'firstComponent' : FirstComponent
+  components :{
+    'FirstComponent' : FirstComponent
   }
 }
 </script>
