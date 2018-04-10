@@ -2,7 +2,9 @@ Welcome to the front_simple_page_web wiki!
 # 这是一个前后端分离的单页面前端框架
 ## 应用技术
 1、[node.js](http://nodejs.cn/) 轻量、高效的JavaScript 运行环境
+
 2、webpack 打包工具
+
 3、vue全家桶（[vue.js](https://cn.vuejs.org/index.html), vue-cli, [vue-router](https://router.vuejs.org/zh-cn/), vue-resource, vue-loader）一款轻量级、高性能、渐进式JavaScript 框架
 4、[iView](https://www.iviewui.com/) 一套基于 Vue.js 的高质量 UI 组件库
 5、[mock.js](http://mockjs.com/) 生成随机数据，拦截 Ajax 请求
