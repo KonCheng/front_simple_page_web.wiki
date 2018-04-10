@@ -98,10 +98,111 @@
 <style scoped>
 </style>
 ```
+2. 把这个组件应用到HelloWorld.vue中
+  1. 导入组件
+    在<script></script>标签的第一行写
+```
+import FirstComponent from '@/components/FirstComponent'
+```
+    注：@表示项目的src文件夹，import文件时，可以不带文件的后缀名
+  2. 注册组件
+    在data()数据后面添加
+```
+comments :{
+    'firstComponent' : FirstComponent
+}
+```
+  3. 使用组件
+    在\<template>\</template>标签的\<div>\</div>里最后面添加
+```
+<firstComponent></firstComponent>
+```
+此时的HelloWorld.vue部分代码如下
+```
+<template>
+  <div class="hello">
+    <h1>{{ msg }}</h1>
+    ...
+    此处部分代码被隐去
+    ...
+      <li>
+        <a
+          href="https://github.com/vuejs/awesome-vue"
+          target="_blank"
+        >
+          awesome-vue
+        </a>
+      </li>
+    </ul>
+    <firstComponent></firstComponent>
+  </div>
+</template>
+
+<script>
+  import FirstComponent from '@/components/FirstComponent'
+export default {
+  name: 'HelloWorld',
+  data () {
+    return {
+      msg: 'Welcome to Your Vue.js App'
+    }
+  },
+  comments :{
+    'firstComponent' : FirstComponent
+  }
+}
+</script>
+
+```
+  4. 在浏览器输入localhost:8080，可以发现FirstComponent.vue的内容显示在页面最下方
+
 2. 在路由中添加一条记录
   1. 打开router目录下的index.js文件
   2. 导入组件文件
 ```
-
+import FirstComponent from '@/components/FirstComponent'
 ```
-  3. 添加路由
+  3. 添加路由，在routes数组中，仿照第一项，添加如下内容
+```
+,{
+    path: '/first',
+    name: 'FirstComponent',
+    component: FirstComponent
+}
+```
+  4. 在浏览器主页地址后添加/first，回车，可以看到成功页面
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/6.png)
+  5. 可以看到，在浏览器地址栏有一个丑陋的#号，实际应用中，会影响用户体验，现在我们删去
+  在router目录下的index.js文件中，routes数组前，添加如下代码：
+`
+mode: 'history',
+`
+重新在浏览器地址栏输入localhost:8080，#号已经不再出现。
+现在，完整的路由文件如下：
+```
+// router/index.js
+import Vue from 'vue'
+import Router from 'vue-router'
+import HelloWorld from '@/components/HelloWorld'
+import FirstComponent from '@/components/FirstComponent'
+
+Vue.use(Router)
+
+export default new Router({
+  mode: 'history',
+  routes: [
+    {
+      path: '/',
+      name: 'HelloWorld',
+      component: HelloWorld
+    },
+    {
+      path: '/first',
+      name: 'FirstComponent',
+      component: FirstComponent
+    }
+  ]
+})
+```
+### 注意组件和一个单独的页面中，使用Vue数据的方式不同
+### 
