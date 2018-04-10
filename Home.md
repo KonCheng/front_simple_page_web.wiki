@@ -6,6 +6,11 @@ Welcome to the front_simple_page_web wiki!
 2、webpack 打包工具
 
 3、vue全家桶（[vue.js](https://cn.vuejs.org/index.html), vue-cli, [vue-router](https://router.vuejs.org/zh-cn/), vue-resource, vue-loader）一款轻量级、高性能、渐进式JavaScript 框架
+
 4、[iView](https://www.iviewui.com/) 一套基于 Vue.js 的高质量 UI 组件库
+
 5、[mock.js](http://mockjs.com/) 生成随机数据，拦截 Ajax 请求
+
 6、nginx 前端服务器
+
+## 搭建教程
