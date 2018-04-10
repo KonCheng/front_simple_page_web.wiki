@@ -20,7 +20,7 @@ Welcome to the front_simple_page_web wiki!
 3. 检验安装
 * 打开命令提示符窗口（按`win+r`，输入`cmd`，点击回车）
 * 输入命令
-`node -v`
+  `node -v`
 
 回车，如果安装正常则打印出当前node.js的版本号（v-8.9.3）；
 
@@ -30,40 +30,57 @@ Welcome to the front_simple_page_web wiki!
 
  注：npm是nodejs提供的包管理工具，后续我们会使用npm安装众多的软件包
 ### 二、安装软件
-1. 安装淘宝镜像。在使用npm安装包时，有可能因为资源在国外造成包下载过慢。通过安装淘宝镜像，可以使用淘宝提供的国内镜像，加快包的下载安装速度。
+1. **安装淘宝镜像。**在使用npm安装包时，有可能因为资源在国外造成包下载过慢。通过安装淘宝镜像，可以使用淘宝提供的国内镜像，加快包的下载安装速度。
 
-`npm install -g cnpm --registry=“https://registry.npm.taobao.org”`
+  `npm install -g cnpm --registry=“https://registry.npm.taobao.org”`
 
-2. 安装webpack
-`cnpm install webpack -g`
+2. **安装webpack**
+
+  `cnpm install webpack -g`
 
 注：使用cnpm命令是使用淘宝镜像下载安装包
 
-3. 安装vue脚手架（vue-cli）。通过vue脚手架，可以快速创建vue项目
+3. **安装vue脚手架（vue-cli）。**通过vue脚手架，可以快速创建vue项目
 
-`npm install vue-cli -g`
+  `npm install vue-cli -g`
 
 ### 三、创建一个Vue项目
-1. 进入要创建项目的根目录
+1. **进入要创建项目的根目录**
 
-`cd 目录路径`
+  `cd 目录路径`
 
-2. 使用vue-cli初始化一个vue项目
+2. **使用vue-cli初始化一个vue项目**
 
-`vue init webpack 工程名称`
+  `vue init webpack 工程名称`
 
 （工程名称不能用中文）
 
 随后依次按提示输入，可直接回车选择默认值
-* Project name （Project name不能含中文和大写字母）
-* Project description（项目介绍）
-* Author（项目作者）
-* Vue bulid（回车选择默认值）
-* Install vue-router（输入Y回车）
-* Use ESLint to lint your code（使用ESLint规范化Vue代码，如果不规范编译时报错，本次不使用，输入n，回车）
-* Set up unit tests（输入n，回车）
-* Setup e2e tests with Nightwatch（输入n，回车）
-* Should we run `npm install` for you after the project has been created?（按上下键选择No,I will handle that myself）
-3. 安装插件
-* `cd 工程目录`（工程目录名同工程名称）
-* `npm install` 安装插件
+* Project name:（Project name不能含中文和大写字母）
+* Project description:（项目介绍）
+* Author:（项目作者）
+* Vue bulid:（回车选择默认值）
+* Install vue-router:（输入Y回车）
+* Use ESLint to lint your code:（使用ESLint规范化Vue代码，如果不规范编译时报错，本次不使用，输入n，回车）
+* Set up unit tests:（输入n，回车）
+* Setup e2e tests with Nightwatch:（输入n，回车）
+* Should we run \`npm install\` for you after the project has been created?（按上下键选择No,I will handle that myself）
+3. **安装插件**
+
+* **进入vue-cli创建的工程目录**
+
+  `cd 工程目录`（工程目录名同工程名称）
+
+* **安装nodejs插件**（不要使用国内镜像cnpm安装）
+
+  `npm install` 
+
+  如果出现npm ERR!请输入命令重试
+
+* **安装vue-router和vue-resource**
+
+  `npm install vue-router vue-resource --save`
+
+  注：--save参数的意义是把vue-router和vue-resource的配置写进项目配置文件
+
+
