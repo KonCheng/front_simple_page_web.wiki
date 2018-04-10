@@ -27,7 +27,7 @@ Welcome to the front_simple_page_web wiki!
 回车，如果安装正常则打印出当前npm的版本号（5.5.1）
  注：npm是nodejs提供的包管理工具，后续我们会使用npm安装众多的软件包
 ### 二、安装软件
-1. 安装淘宝镜像。通过安装淘宝镜像，在使用npm安装包时，有可能因为资源在国外造成包下载过慢。可以使用淘宝提供的国内镜像，加快安装速度。
+1. 安装淘宝镜像。在使用npm安装包时，有可能因为资源在国外造成包下载过慢。通过安装淘宝镜像，可以使用淘宝提供的国内镜像，加快包的下载安装速度。
 
 `npm install -g cnpm --registry= https://registry.npm.taobao.org`
 
@@ -39,3 +39,4 @@ Welcome to the front_simple_page_web wiki!
 3. 安装vue脚手架（vue-cli）。通过vue脚手架，可以快速创建vue项目
 
 `npm install vue-cli -g`
+
