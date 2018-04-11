@@ -173,3 +173,76 @@ export default new Router({
 ```
 再次刷新浏览器，发现#号已经不见了，DONE!
 ![](https://github.com/KonCheng/front_simple_page_web/blob/master/7.png)
+
+## 动态路由匹配
+下面介绍一个实际的业务场景：
+  有一个用户信息组件，需要根据用户id显示不同的信息。例如我们要用/usr/KonCheng显示用户id为KonCheng的用户信息，用/usr/Zhaoz显示用户id为Zhaoz的用户信息，但是我们不肯为每一个用户添加一条路由，这时，我们就需要动态路由匹配。
+### 用法
+1. 创建一个UserComponent.vue用来显示用户信息
+```
+<template>
+  <div id="usercomponent">
+    <h1>This is usercomponent</h1>
+  </div>
+</template>
+<script>
+  export default {
+    name: "NameComponent"
+  }
+</script>
+
+<style scoped>
+</style>
+```
+2. 为UserComponent添加动态路由
+* 在router/index.js文件中定义FirstComponent组件
+```
+import UserComponent from '@/components/UserComponent'
+```
+  * 将组件映射到路由实例
+```
+{
+      path:'/user/:id',  //注意此处的写法
+      name:'UserComponent',
+      component: UserComponent
+}
+```
+3. 在UserComponent中处理用户id
+  通过$route.params.id获取id
+```
+data() {
+      return {
+        id: this.$route.params.id
+      }
+}
+```
+  使用
+```
+this user's id is {{ id }} !
+```
+完整的UserComponent.vue文件如下
+```
+<template>
+  <div id="usercomponent">
+    <h1>This is usercomponent</h1>
+     this user's id is {{ id }} !
+  </div>
+</template>
+<script>
+  export default {
+    name: "NameComponent",
+    data() {
+      return {
+        id: this.$route.params.id
+      }
+    }
+  }
+</script>
+
+<style scoped>
+</style>
+```
+  测试
+  在浏览器地址栏输入localhost:8080/usr/KonCheng，浏览器显示如下界面
+
+
