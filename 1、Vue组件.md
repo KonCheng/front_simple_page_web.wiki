@@ -1,5 +1,5 @@
 # Vue.js开发之旅第一步-Vue组件
-推荐使用[WebStorm](https://download.jetbrains.8686c.com/webstorm/WebStorm-2018.1.exe)软件进行开发
+* 推荐使用[WebStorm](https://download.jetbrains.8686c.com/webstorm/WebStorm-2018.1.exe)软件进行开发
 
 ## 项目结构
 ![](https://github.com/KonCheng/front_simple_page_web/blob/master/2.png)
