@@ -29,6 +29,7 @@ const data = Mock.mock(
 )
 ```
 拦截'/api/book/get'的请求，按下面的规则生成返回数据，具体语法请参考[官方文档](https://github.com/nuysoft/Mock/wiki/Syntax-Specification)。
+
 4. 输出数据
 ```
 export default {
