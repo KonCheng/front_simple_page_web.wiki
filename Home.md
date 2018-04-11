@@ -1,5 +1,5 @@
 Welcome to the front_simple_page_web wiki!
-# 这是一个前后端分离的单页面前端框架
+# 这是一个前后端分离的单页面前端项目
 ## 应用技术
 1、**[node.js](http://nodejs.cn/)** 轻量、高效的JavaScript 运行环境
 
