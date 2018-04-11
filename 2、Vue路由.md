@@ -137,3 +137,39 @@ export default new Router({
 ```
 3. 测试
   在浏览器地址栏输入localhost:8080/#/first，显示如下界面
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/6.png)
+## 细节
+我们发现在地址栏，总会带有一个丑陋的#号，会影响用户体验，现在我们删掉它
+
+在创建路由实例时，设置为history模式
+```
+mode: 'history',
+```
+完整代码如下
+```
+import Vue from 'vue'
+import Router from 'vue-router'
+import HelloWorld from '@/components/HelloWorld'
+import FirstComponent from '@/components/FirstComponent'
+
+Vue.use(Router)
+
+export default new Router({
+  mode: 'history',
+  routes: [
+    {
+      path: '/',
+      name: 'HelloWorld',
+      component: HelloWorld
+    },
+    {
+      path: '/first',
+      name: 'FirstComponent',
+      component: FirstComponent
+    }
+  ]
+})
+
+```
+再次刷新浏览器，发现#号已经不见了，DONE!
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/7.png)
