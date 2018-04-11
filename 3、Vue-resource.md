@@ -40,5 +40,64 @@ vue的生命周期钩子是指在Vue实例生命周期对应过程中执行的�
 
 Vue的生命周期如下图
 
+![](https://cn.vuejs.org/images/lifecycle.png)
 
 * 数据展示
+```
+<div id="rankcomponent">
+    <h2>Ranks</h2>
+    <ul>
+      <li v-for="book in books">{{book.title}}</li>
+    </ul>
+</div>
+```
+完整的RankComponent.vue文件如下
+```
+<template>
+  <div id="rankcomponent">
+    <h1>This is a title.</h1>
+    <a href="mailto:cydyx00@vip.qq.com"> written by {{ author }} </a>
+    <h2>Ranks</h2>
+    <ul>
+      <li v-for="book in books">{{book.title}}</li>
+    </ul>
+  </div>
+</template>
+
+<script>
+  export default {
+    name: "firstComponent",
+    data() {
+      return {
+        author: 'KonCheng<cydyx00@vip.qq.com>',
+        books: []
+      }
+    },
+    mounted: function () {
+      this.$http.jsonp('https://api.douban.com/v2/movie/top250?count=10', {}, {
+        headers: {},
+        emulateJSON: true
+      }).then(function (response) {
+        this.books = response.data.subjects;
+      }), function (response) {
+        console.log(response);
+      }
+    }
+  }
+</script>
+
+<style scoped>
+
+</style>
+```
+为RankComponent添加一条路由
+```
+import RankComponent from '@/components/RankComponent'
+...
+{
+      path: '/rank',
+      name: 'RankComponent',
+      component: RankComponent
+}
+```
+测试
