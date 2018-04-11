@@ -244,5 +244,5 @@ this user's id is {{ id }} !
 ```
   测试
   在浏览器地址栏输入localhost:8080/usr/KonCheng，浏览器显示如下界面
-
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/8.png)
 
