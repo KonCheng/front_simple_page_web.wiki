@@ -137,7 +137,7 @@ export default new Router({
 ```
 3. 测试
   在浏览器地址栏输入localhost:8080/#/first，显示如下界面
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/6.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/6.png)
 ## 细节
 我们发现在地址栏，总会带有一个丑陋的#号，会影响用户体验，现在我们删掉它
 
@@ -172,7 +172,7 @@ export default new Router({
 
 ```
 再次刷新浏览器，发现#号已经不见了，DONE!
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/7.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/7.png)
 
 ## 动态路由匹配
 下面介绍一个实际的业务场景：
@@ -244,5 +244,5 @@ this user's id is {{ id }} !
 ```
 ### 测试
   在浏览器地址栏输入localhost:8080/usr/KonCheng，浏览器显示如下界面
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/8.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/8.png)
 
