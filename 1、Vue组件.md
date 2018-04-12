@@ -2,7 +2,7 @@
 * 推荐使用[WebStorm](https://download.jetbrains.8686c.com/webstorm/WebStorm-2018.1.exe)软件进行开发
 
 ## 项目结构
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/2.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/2.png)
 
 * build：build配置文件
 * config：配置文件
@@ -59,7 +59,7 @@
 
 用浏览器打开.html文件，会发现使用模版语法的地方，已经被替换成了Vue实例中用data声明的值。
 
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/3.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/3.png)
 
 ### 数据绑定
 在id为'app'的/<div>里添加一个input输入框
@@ -69,7 +69,7 @@
 
 在输入框输入数值，会发现上面显示的数值随之改变，这就是vue的数据绑定.
 
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/4.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/4.png)
 
 除此之外，Vue还可以与从服务器获取来的值进行数据绑定.
 
@@ -155,7 +155,7 @@ export default {
 
 ```
   * 在浏览器输入localhost:8080，可以发现FirstComponent.vue的内容显示在页面最下方
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/7.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/7.png)
 
 ### 注意组件和一个单独的页面中，使用Vue数据的方式不同
 ### 
