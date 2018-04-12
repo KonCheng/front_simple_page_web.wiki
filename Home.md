@@ -28,7 +28,7 @@ Welcome to the front_simple_page_web wiki!
 
 回车，如果安装正常则打印出当前npm的版本号（5.5.1）
 
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/1.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/1.png)
 
  注：npm是nodejs提供的包管理工具，后续我们会使用npm安装众多的软件包
 ### 二、安装软件
@@ -93,7 +93,7 @@ Welcome to the front_simple_page_web wiki!
 
   出现编译成功提示后，在浏览器输入http://localhost:8080，显示出 Welcome to Your Vue.js App 界面，即安装成功。
 
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/5.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/5.png)
 ## 填坑！！
 执行`npm run dev`命令后，提示Error: Cannot find module 'opn'等
 
