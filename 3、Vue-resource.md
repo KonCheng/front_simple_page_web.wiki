@@ -103,7 +103,7 @@ import RankComponent from '@/components/RankComponent'
 测试
 
 在浏览器地址栏输入localhost:8080/rank，看到以下界面
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/9.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/9.png)
 
 ## 解决Vue-Resource跨域请求问题
 我们仿照上面写一个BookComponent.vue，并为它分配一个path为'/book'的路由，不过把http请求的内容换成如下内容
@@ -121,11 +121,11 @@ mounted: function () {
 ```
 在浏览器地址栏输入localhost:8080/book，回发现页面并没有展示数据。（不要怀疑这个url没有返回数据，你可以在浏览器直接访问这个链接查看）
 
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/10.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/10.png)
 
 在本页面右键检查，在console控制台发现错误
 
-![](https://github.com/KonCheng/front_simple_page_web/blob/master/11.png)
+![](https://github.com/KonCheng/front_simple_page_web/blob/master/wiki/11.png)
 
 ```
 Failed to load http://111.206.102.123:8080/test/book/get: No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://localhost:8080' is therefore not allowed access.
